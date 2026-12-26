@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local data / caches
+*.log
+.cache/
+data/
+workspace/
+
+# Eval datasets: do not commit raw public benchmarks (record download commands in docs/eval)
+eval/datasets/*
+!eval/datasets/.gitkeep
+!eval/datasets/README.md
+
+# Eval raw outputs (keep reports & sampled ids; large raw outputs can go to release)
+eval/reports/raw/*.jsonl
+eval/reports/raw/*.csv
+!eval/reports/raw/.gitkeep
+
+# Local planning, personal notes and unpublished drafts
+/docs/plan.md
+/docs/learning/
+/docs/.private/
+/docs/design-template.md
+/docs/research/reading-notes-template.md
